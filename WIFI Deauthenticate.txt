@@ -1,0 +1,27 @@
+1) All Wifi Router Check =>
+
+Plug in Wifi adapter and Run:
+
+airodump-ng wlan0
+
+2) Only 5 GHz Wifi Router Check =>
+
+airodump-ng --band a  wlan0
+
+3) 2.4 and 5 GHz Both Wifi Router Check =>
+
+airodump-ng --band bga  wlan0
+
+4) Sniffing with Wireshark =>
+
+a) airodump-ng --bssid (Example:B0:4E:26:DB:36:24) --channel (Example) --write test wlan0
+
+b) "Ctrl + c" For stopping creating test file
+
+c) Run "wireshark"
+
+d) Open file test.cap 
+
+5) WIFI Deauthentication (Wifi Off Particular device) =>
+
+airodump-ng --bssid B0:4E:26:DB:36:24 --channel 11  wlan0
